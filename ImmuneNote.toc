@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: ImmuneNote
+## Notes: Remembers which mob was immune to which of your spells and tints that spell red on the action bar when you target the same kind of mob
+## Version: 1.0
+## SavedVariables: ImmuneNoteDB
+ImmuneNote_Core.lua
+ImmuneNote_MobKey.lua
+ImmuneNote_SpellKey.lua
+ImmuneNote_Store.lua
+ImmuneNote_Recorder.lua
+ImmuneNote_LogReader.lua
+ImmuneNote_BarMarks.lua
+ImmuneNote_Commands.lua
